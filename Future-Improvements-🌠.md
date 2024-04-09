@@ -1,9 +1,9 @@
 ## Minor Improvements
 
-- [ ] remove `word-break: break-all;`
-- [ ] rewrite prompt for GPT 
-- [ ] add name to authors
-- [ ] correct versioning in `.toml`
+- [x] remove `word-break: break-all;`
+- [x] rewrite prompt for GPT 
+- [x] add name to authors
+- [x] correct versioning in `.toml`
 - [ ] Locally provide the remaining assets for offline experience
 
 ## Next Update
